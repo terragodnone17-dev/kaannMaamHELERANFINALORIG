@@ -1,0 +1,3 @@
+need to fix schema.sql not working as intended
+
+need to fix DATABASE its embedde on the browser SQLite base on f12 application IndexDB 
