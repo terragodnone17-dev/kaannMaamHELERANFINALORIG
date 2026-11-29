@@ -1,0 +1,7 @@
+C:\Users\User\OneDrive\Documents\NWSSU 3rd year\HELERAN
+
+data save file path from db.js 
+C:\Users\User\AppData\Local\Microsoft\Edge\User Data\Default\IndexedDB\file__0.indexeddb.leveldb
+
+
+php, MySQL, framework an gin recommend ni seth
